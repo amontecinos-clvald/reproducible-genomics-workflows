@@ -1,0 +1,6 @@
+project	stage	status	scope
+P13	dry_run	PASS	DAG planning
+P13	Snakemake	PASS	Expected two-sample summary
+P13	repeat_execution	PASS	Second invocation exited successfully (outputs retained)
+P13	SLURM_template	PASS	Bash syntax only; no job submitted
+P13	SLURM_execution	PENDING	No cluster job submitted

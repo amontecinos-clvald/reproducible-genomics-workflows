@@ -1,0 +1,5 @@
+__pycache__/
+run/
+.snakemake/
+logs_PRIVATE/
+*.log
